@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-native",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022"],
+    "types": ["react", "react-native"],
+    "noEmit": true
+  },
+  "include": ["App.tsx", "src/**/*", "../../packages/core/src/**/*", "../../packages/ui/src/**/*"]
+}

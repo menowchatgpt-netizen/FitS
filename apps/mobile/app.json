@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "FitS",
+    "slug": "fits",
+    "version": "0.1.0",
+    "scheme": "fits",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "splash": {
+      "backgroundColor": "#06070A",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fits.app"
+    },
+    "android": {
+      "package": "com.fits.app",
+      "adaptiveIcon": { "backgroundColor": "#06070A" }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router"],
+    "extra": {
+      "supabaseUrl": "$SUPABASE_URL",
+      "supabaseAnonKey": "$SUPABASE_ANON_KEY",
+      "geminiApiKey": "$GEMINI_API_KEY",
+      "exerciseDbApiKey": "$EXERCISEDB_API_KEY",
+      "exerciseDbHost": "$EXERCISEDB_HOST"
+    }
+  }
+}

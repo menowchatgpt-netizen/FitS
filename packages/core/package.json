@@ -1,0 +1,29 @@
+{
+  "name": "@fits/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types/index.ts",
+    "./ai": "./src/ai/index.ts",
+    "./engine": "./src/engine/index.ts",
+    "./supabase": "./src/supabase/index.ts",
+    "./exercises": "./src/exercises/index.ts",
+    "./store": "./src/store/index.ts",
+    "./i18n": "./src/i18n/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "zustand": "^4.5.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}

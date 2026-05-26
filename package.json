@@ -1,0 +1,27 @@
+{
+  "name": "fits",
+  "private": true,
+  "version": "0.1.0",
+  "description": "FitS — Ultra-premium AI fitness ecosystem (mobile + web + PWA)",
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:mobile": "pnpm --filter @fits/mobile start",
+    "dev:web": "pnpm --filter @fits/web dev",
+    "build:web": "pnpm --filter @fits/web build",
+    "build:core": "pnpm --filter @fits/core build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "turbo": "^2.0.6"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
